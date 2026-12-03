@@ -102,6 +102,7 @@ Topic 7: <b>[Benchmarks: simulators, environments, datasets](#benchmark)</b>
 8. <a href="https://github.com/annika-thomas/MIT-PALS?tab=readme-ov-file">MIT Perception and Localization Seminar</a>
 9. <a href="https://github.com/ga642381/speech-trident">speech-trident</a>
 10. <a href="https://github.com/BaiShuanghao/my_arXiv_daily">my_arXiv_daily</a>  
+11. <a href="https://github.com/fendouai/awesome-embodied-ai">Awesome Embodied AI</a> (robot-learning models, simulators, datasets, and benchmarks)
 
 # Userful Tools
 
